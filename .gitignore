@@ -1,0 +1,9 @@
+.idea/*
+.config_secret/*
+.idea/
+Thumbs.db
+db.sqlite3
+.DS_Store
+__pycache__/
+/media/
+/static/font-awesome/
